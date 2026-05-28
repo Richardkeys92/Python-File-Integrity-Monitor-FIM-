@@ -1,0 +1,11 @@
+/extensions/
+/cli/
+/projects/
+/protected_files/
+baseline.txt
+.vscode/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+Thumbs.db
